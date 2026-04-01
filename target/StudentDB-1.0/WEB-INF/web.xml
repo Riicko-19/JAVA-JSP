@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+  <servlet>
+    <servlet-name>InsertData</servlet-name>
+    <servlet-class>com.database.servlet.InsertData</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>InsertData</servlet-name>
+    <url-pattern>/InsertData</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>DeleteData</servlet-name>
+    <servlet-class>com.database.servlet.DeleteData</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>DeleteData</servlet-name>
+    <url-pattern>/DeleteData</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>UpdateData</servlet-name>
+    <servlet-class>com.database.servlet.UpdateData</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>UpdateData</servlet-name>
+    <url-pattern>/UpdateData</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>DispData</servlet-name>
+    <servlet-class>com.database.servlet.DispData</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>DispData</servlet-name>
+    <url-pattern>/DispData</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ListData</servlet-name>
+    <servlet-class>com.database.servlet.ListData</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ListData</servlet-name>
+    <url-pattern>/ListData</url-pattern>
+  </servlet-mapping>
+
+</web-app>

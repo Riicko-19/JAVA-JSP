@@ -1,0 +1,5 @@
+com\database\servlet\DeleteData.class
+com\database\servlet\ListData.class
+com\database\servlet\InsertData.class
+com\database\servlet\UpdateData.class
+com\database\servlet\DispData.class
